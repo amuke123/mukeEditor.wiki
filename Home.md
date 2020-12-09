@@ -14,7 +14,17 @@ Welcome to the mukeEditor wiki!
 `<script src="../mukeEditor.js"></script>`为引入js脚本；
 
 `<script>var editor = MK.getEditor('editor');</script>`
-是编辑器初始化，`MK.getEditor('editor')`中的'editor'是textarea输入框的id，如果需要初始化参数可以写作`var editor = MK.getEditor('editor',{width:'100%',height:"280px",uploadKey:false});`这种形式；
+是编辑器初始化
+`MK.getEditor('editor')`中的'editor'是textarea输入框的id
+如果需要初始化参数可以写作
+
+`var editor = MK.getEditor('editor',{
+	width:'100%',
+	height:"280px",
+	uploadKey:false
+});`
+
+这种形式；
 
 **初始化支持的参数如下：**
 
