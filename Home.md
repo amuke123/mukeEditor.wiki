@@ -34,12 +34,14 @@ uploadUrl 文件上传支持文件，默认值："php/upfile.php"，上传文件
 
 uploadPath 上传文件保存路径，默认值："themes/uploadfile"，保存上传文件的路径，务必保证路径真实存在，不然会上传失败，值为字符串；
 
-navs 初始化功能区，值为数组，形式
-
-`navs:['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','cut','copy','paste','delete','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`
-
-以上是编辑器支持的全部功能，使用时可视情况设置，默认值
+navs 初始化功能区，值为数组，默认值
 
 `['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`
+
+设置形式
+
+`navs:['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','cut','copy','paste','delete','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about'],`
+
+**功能区**
 
 
