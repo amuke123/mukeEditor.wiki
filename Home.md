@@ -24,7 +24,7 @@ Welcome to the mukeEditor wiki!
 	uploadKey:false
 });`
 
-这种形式；
+这种形式
 
 **初始化支持的参数如下：**
 
