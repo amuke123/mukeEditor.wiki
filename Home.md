@@ -44,6 +44,12 @@ uploadUrl 文件上传支持文件，默认值："php/upfile.php"，上传文件
 
 uploadPath 上传文件保存路径，默认值："themes/uploadfile"，保存上传文件的路径，务必保证路径真实存在，不然会上传失败，值为字符串；
 
+fileType 允许上传到文件后缀名，值为键值对数值，默认值
+
+`{image:["jpg","jpeg","gif","png"],audio:["mp3","wav"],video:["avi","mp4","ogg","rm"],file:["rar","zip","txt","pdf","docx","doc","xls","xlsx"]}`
+
+image 后是支持的图片后缀名，audio 后是支持的音频后缀名，video  后是支持的视频后缀名，file 后是支持的文件后缀名；
+
 navs 初始化功能区，值为数组，默认值
 
 `['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`
