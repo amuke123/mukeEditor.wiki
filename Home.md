@@ -48,10 +48,6 @@ navs 初始化功能区，值为数组，默认值
 
 `['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`
 
-设置形式
-
-`navs:['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','cut','copy','paste','delete','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about'],`
-
 **功能区说明**
 
 	html:'html代码',
