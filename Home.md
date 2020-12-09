@@ -8,6 +8,7 @@ Welcome to the mukeEditor wiki!
 <script src="../mukeEditor.js"></script>
 <script>var editor = MK.getEditor('editor');</script>
 
+
 其中`<textarea id="editor"></textarea>`为textarea输入框,在需要显示编辑器的位置添加textarea输入框,id在当前页面必须是唯一的值；
 
 `<script src="../mukeEditor.js"></script>`为引入js脚本；
