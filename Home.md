@@ -5,7 +5,6 @@ Welcome to the mukeEditor wiki!
 使用页面中添加以下代码
 
 `<textarea id="editor"></textarea>
-
 <script src="../mukeEditor.js"></script>
 <script>
 var editor = MK.getEditor('editor');
@@ -15,9 +14,7 @@ var editor = MK.getEditor('editor');
 
 `<script src="../mukeEditor.js"></script>`为引入js脚本；
 
-`<script>
-var editor = MK.getEditor('editor');
-</script>`
+`<script>var editor = MK.getEditor('editor');</script>`
 是编辑器初始化，`MK.getEditor('editor')`中的'editor'是textarea输入框的id，如果需要初始化参数可以写作`var editor = MK.getEditor('editor',{width:'100%',height:"280px",uploadKey:false});`这种形式；
 
 初始化支持的参数如下：
@@ -31,4 +28,7 @@ uploadKey 开启文件上传功能，默认值：false，true 开启上传功能
 uploadUrl 文件上传支持文件，默认值："php/upfile.php"，上传文件支持文件地址（php版），本来是上传类，由于编辑器需要独立出来，改成了单个文件形式，需要上传类的可联系作者，值为字符串；
 uploadPath 上传文件保存路径，默认值："themes/uploadfile"，保存上传文件的路径，务必保证路径真实存在，不然会上传失败，值为字符串；
 navs 初始化功能区，值为数组，形式
-`navs:['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','cut','copy','paste','delete','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`；以上是编辑器支持的全部功能，使用时可视情况设置，默认值为`['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`;
+`navs:['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','cut','copy','paste','delete','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`
+以上是编辑器支持的全部功能，使用时可视情况设置，默认值
+`['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`
+
