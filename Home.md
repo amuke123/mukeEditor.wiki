@@ -77,7 +77,7 @@ navs 初始化功能区，值为数组，默认值
 	indent:'缩进',
 	outdent:'减少缩进',
 	link:'链接',
-	textBlock:'文本块',
+	textBlock:'引用',//文本块
 	code:'程序代码',
 	unlink:'取消链接',
 	selectAll:'全选',
