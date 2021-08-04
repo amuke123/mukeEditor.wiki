@@ -56,6 +56,8 @@ navs 初始化功能区，值为数组，默认值
 
 `['html','|','bold','italic','underline','strike','fontSize','fontFamily','paragraph','color','backColor','|','orderedList','unorderedList','left','center','right','full','indent','outdent','subscript','superscript','|','link','unlink','textBlock','code','hr','selectAll','removeStyle','removeHtml','|','image','audio','video','file','|','undo','redo','|','about']`
 
+详细的navs支持值和含义请看下方的功能区说明
+
 **功能区说明**
 
 	html:'html代码',
