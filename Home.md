@@ -5,7 +5,9 @@ Welcome to the mukeEditor wiki!
 **使用页面中添加以下代码**
 
 <textarea id="editor"></textarea>
+
 <script src="../mukeEditor.js"></script>
+
 <script>var editor = MK.getEditor('editor');</script>
  
  
