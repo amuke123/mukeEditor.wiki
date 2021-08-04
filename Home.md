@@ -4,13 +4,13 @@ Welcome to the mukeEditor wiki!
 
 **使用页面中添加以下代码**
 
-<textarea id="editor"></textarea>
+`<textarea id="editor"></textarea>`
 
-<script src="../mukeEditor.js"></script>
+`<script src="../mukeEditor.js"></script>`
 
-<script>var editor = MK.getEditor('editor');</script>
- 
- 
+`<script>var editor = MK.getEditor('editor');</script>`
+
+
 其中`<textarea id="editor"></textarea>`为textarea输入框,在需要显示编辑器的位置添加textarea输入框,id在当前页面必须是唯一的值；
 
 `<script src="../mukeEditor.js"></script>`为引入js脚本；
