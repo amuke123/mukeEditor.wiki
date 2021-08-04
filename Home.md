@@ -34,19 +34,19 @@ width 宽度，默认值："100%"，可设置为 像素（px）形式或百分�
 
 height 高度，默认值："280px"，建议设置为 像素（px）形式，值为字符串；
 
-language 语言包，默认值："zh-CN"，值为字符串；
+language 语言包，默认值："zh-CN"，当前提供zh-CN和en语言包，值为字符串；
 
-style 编辑器样式，默认值："style"，当前版本不建议更改，值为字符串；
+style 编辑器样式，默认值："style"，当前版本仅提供了"style"的默认样式，不建议修改，值为字符串；
 
-autoHeight 高度自动变化，默认值：true，true 自动高度，false 固定高度；
+autoHeight 高度自动变化，默认值：true，true 自动高度，编辑框的高度会随着内容的高度自动增减，最小高度为height的值，false 固定高度，即高度固定为height的值，值为布尔值；
 
-uploadKey 开启文件上传功能，默认值：false，true 开启上传功能，需要支持文件辅助和相应语言环境（本版本做了php版的上传功能），本地无法上传，false 关闭上传功能；
+uploadKey 开启文件上传功能，默认值：false，设置 true 开启上传功能，需要支持文件辅助和相应的语言运行环境（当前版本支持php版上传功能），没有环境支持时无法上传，false 关闭上传功能，值为布尔值；
 
-uploadUrl 文件上传支持文件，默认值："php/upfile.php"，上传文件支持文件地址（php版），本来是上传类，由于编辑器需要独立出来，改成了单个文件形式，需要上传类的可联系作者，值为字符串；
+uploadUrl 文件上传支持文件，默认值："php/upfile.php"，上传附件支持文件地址（php版，uploadKey开启后，php为默认的语言接收环境，请在php环境下测试上传功能），本来是上传类，由于编辑器需要独立出来，改成了单个文件形式，需要上传类的可联系作者，值为字符串；
 
-uploadPath 上传文件保存路径，默认值："themes/uploadfile"，保存上传文件的路径，务必保证路径真实存在，不然会上传失败，值为字符串；
+uploadPath 上传文件保存路径，默认值："themes/uploadfile"，上传文件的保存路径，务必保证路径真实存在，不然会上传失败，值为字符串；
 
-fileType 允许上传到文件后缀名，值为键值对数值，默认值
+fileType 允许上传的文件后缀名，值为键值对数值，默认值
 
 `{image:["jpg","jpeg","gif","png"],audio:["mp3","wav"],video:["avi","mp4","ogg","rm"],file:["rar","zip","txt","pdf","docx","doc","xls","xlsx"]}`
 
