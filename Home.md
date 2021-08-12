@@ -30,8 +30,9 @@ Welcome to the mukeEditor wiki!
 
 **初始化支持的参数如下：**
 
------新添加参数-----
+-----v 1.2.0 新添加参数-----
 
+filterMode script标签过滤设置开关，默认值：true，true 开启 ，false 关闭过滤功能，值为布尔类型；
 
 -----原参数-----
 
